@@ -1,0 +1,15 @@
+Dataset,Proposed vs,Delta macro-F1 (pts),CI low,CI high,p
+Eye Diseases (4 classes),DenseNet-121,-0.11,-1.06,0.87,0.602
+Eye Diseases (4 classes),Ensemble DenseNet-121 + Swin-T,-0.03,-0.98,0.95,0.537
+Eye Diseases (4 classes),EfficientNet-B0,0.82,-0.56,2.17,0.096
+Eye Diseases (4 classes),MobileNetV3-L,0.9,-1.28,3.08,0.214
+Eye Diseases (4 classes),Swin-T,1.45,0.12,2.86,0.015
+Eye Diseases (4 classes),ResNet-50,1.46,0.32,2.62,0.006
+Eye Diseases (4 classes),ConvNeXt-T,1.82,0.63,3.1,0.001
+ODIR-5K (8 classes),Ensemble DenseNet-121 + Swin-T,-0.68,-2.63,1.15,0.775
+ODIR-5K (8 classes),DenseNet-121,-0.33,-2.27,1.45,0.657
+ODIR-5K (8 classes),ConvNeXt-T,0.18,-2.17,2.43,0.443
+ODIR-5K (8 classes),Swin-T,2.03,-0.67,4.36,0.064
+ODIR-5K (8 classes),MobileNetV3-L,2.99,-0.97,6.89,0.08
+ODIR-5K (8 classes),EfficientNet-B0,4.35,1.58,7.22,0.001
+ODIR-5K (8 classes),ResNet-50,6.87,4.1,9.65,0.0

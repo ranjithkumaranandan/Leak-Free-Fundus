@@ -1,0 +1,4 @@
+__pycache__/
+*.pt
+processed_384/
+results/*/

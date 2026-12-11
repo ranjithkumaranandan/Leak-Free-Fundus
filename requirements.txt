@@ -1,0 +1,7 @@
+# Install PyTorch first for your CUDA version, e.g.:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+timm>=1.0.9
+numpy
+pandas
+scikit-learn
+pillow
